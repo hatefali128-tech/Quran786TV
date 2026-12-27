@@ -2,7 +2,7 @@
 
 **Quran786TV** is a fork of [Arshad Quran TV](https://github.com/hatefali128-tech/Arshad_Quran_Android_TV), rebuilt and enhanced for Android TV.
 
-## Android box[Android Box](https://www.amazon.com/android-tv-box/s?k=android+tv+box) version is on this fork [Vega Quran](https://github.com/alrfsoft-ir/Vega-Quran)
+## Android box - [Android Box](https://www.amazon.com/android-tv-box/s?k=android+tv+box) version is on this fork [Vega Quran](https://github.com/alrfsoft-ir/Vega-Quran)
 
 ## Features
 
