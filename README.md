@@ -1,14 +1,12 @@
 # Quran 786 TV — Multi-language Quran Player for [Android TV](https://www.android.com/tv/) And [Google TV](https://tv.google/)| 4 Reciters, 4 Recitations, 100% Free, No Ads - NO TV
-# Unrestricted version — Android version, no Android TV required? [Download This Version](https://github.com/alrfsoft-ir/Vega-Quran)
 
+## Unrestricted version — Android version, no Android TV required? [Download This Version](https://github.com/alrfsoft-ir/Vega-Quran)
 
-
-**Quran786TV** is a fork of [Arshad Quran TV](https://github.com/hatefali128-tech/Arshad_Quran_Android_TV), rebuilt and enhanced for Android TV.
-
+## If you need a lightweight, small-size version for a low-end Android TV, check out this fork [Rigel Quran](https://github.com/hatefali128-tech/Rigel-Quran)
 
 ## The [Android Box](https://www.amazon.com/android-tv-box/s?k=android+tv+box) version is on the [Vega Quran](https://github.com/alrfsoft-ir/Vega-Quran) fork.
 
-
+**Quran786TV** is a fork of [Arshad Quran TV](https://github.com/hatefali128-tech/Arshad_Quran_Android_TV), rebuilt and enhanced for Android TV.
 
 ## Features
 
